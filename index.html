@@ -1,19 +1,172 @@
-AI Interview System IT & CSE Talent Suite
 
-Workspace
- Dashboard
-AI Modules
- Communication Skills  Group Discussion  AI Mock Tests
-Reports & Config
- History & Reports  Settings & AI
-AS
-Aarav Sharma
-CSE · Software Engineer
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Interview System</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
 
-Dashboard
-IT & CSE interview readiness overview
+<div class="sidebar">
+    <h2><i class="fa-solid fa-robot"></i> InterviewAI</h2>
 
-Hybrid AI Ready 
-Loading AI Interview System…
-Report
-Print Report 
+    <p class="menu-title">MENU</p>
+
+    <a href="#" class="active"><i class="fa fa-home"></i> Dashboard</a>
+    <a href="#mock"><i class="fa fa-video"></i> AI Mock Interview</a>
+    <a href="#skills"><i class="fa fa-brain"></i> Technical Skills</a>
+    <a href="#communication"><i class="fa fa-comments"></i> Communication</a>
+    <a href="#aptitude"><i class="fa fa-calculator"></i> Aptitude Test</a>
+    <a href="#coding"><i class="fa fa-code"></i> Coding Test</a>
+    <a href="#history"><i class="fa fa-clock"></i> Interview History</a>
+    <a href="#settings"><i class="fa fa-gear"></i> Settings</a>
+
+    <div class="sidebar-bottom">
+        <i class="fa fa-circle-user"></i>
+        <div>
+            <b>Student</b>
+            <small>Free Account</small>
+        </div>
+    </div>
+</div>
+
+<main>
+    <header>
+        <div>
+            <h1>Dashboard</h1>
+            <p>Welcome back! Ready to improve your interview skills?</p>
+        </div>
+        <div class="profile">
+            <i class="fa fa-bell"></i>
+            <i class="fa fa-user-circle"></i>
+        </div>
+    </header>
+
+    <section class="welcome">
+        <div>
+            <h2>Prepare. Practice. Succeed!</h2>
+            <p>Improve your interview performance with AI-powered practice.</p>
+            <button onclick="startInterview()">Start AI Interview <i class="fa fa-arrow-right"></i></button>
+        </div>
+        <i class="fa-solid fa-robot robot"></i>
+    </section>
+
+    <h2 class="section-title">Your Overview</h2>
+
+    <section class="stats">
+        <div class="card">
+            <i class="fa fa-video blue"></i>
+            <p>Total Interviews</p>
+            <h2 id="interviews">12</h2>
+            <small>Practice sessions completed</small>
+        </div>
+
+        <div class="card">
+            <i class="fa fa-chart-line green"></i>
+            <p>Average Score</p>
+            <h2>85%</h2>
+            <small>Overall performance</small>
+        </div>
+
+        <div class="card">
+            <i class="fa fa-clock orange"></i>
+            <p>Practice Hours</p>
+            <h2>24 Hrs</h2>
+            <small>Total learning time</small>
+        </div>
+
+        <div class="card">
+            <i class="fa fa-trophy purple"></i>
+            <p>Current Rank</p>
+            <h2>Top 10</h2>
+            <small>Keep improving!</small>
+        </div>
+    </section>
+
+    <h2 class="section-title">Practice Categories</h2>
+
+    <section class="categories" id="skills">
+
+        <div class="category" id="communication">
+            <i class="fa fa-comments blue"></i>
+            <h3>Communication Skills</h3>
+            <p>Improve speaking, confidence and fluency.</p>
+            <div class="progress"><span style="width:80%"></span></div>
+            <small>80% Completed</small>
+            <button onclick="practice('Communication Skills')">Start Practice</button>
+        </div>
+
+        <div class="category">
+            <i class="fa fa-laptop-code purple"></i>
+            <h3>Technical Skills</h3>
+            <p>Practice technical interview questions.</p>
+            <div class="progress"><span style="width:65%"></span></div>
+            <small>65% Completed</small>
+            <button onclick="practice('Technical Skills')">Start Practice</button>
+        </div>
+
+        <div class="category" id="aptitude">
+            <i class="fa fa-calculator orange"></i>
+            <h3>Aptitude Test</h3>
+            <p>Improve logical and quantitative reasoning.</p>
+            <div class="progress"><span style="width:70%"></span></div>
+            <small>70% Completed</small>
+            <button onclick="practice('Aptitude Test')">Start Practice</button>
+        </div>
+
+        <div class="category" id="coding">
+            <i class="fa fa-code green"></i>
+            <h3>Coding Skills</h3>
+            <p>Test programming and problem-solving skills.</p>
+            <div class="progress"><span style="width:55%"></span></div>
+            <small>55% Completed</small>
+            <button onclick="practice('Coding Skills')">Start Practice</button>
+        </div>
+
+    </section>
+
+    <h2 class="section-title">Recent Interview Activity</h2>
+
+    <section class="activity" id="history">
+        <table>
+            <thead>
+                <tr>
+                    <th>Interview</th>
+                    <th>Date</th>
+                    <th>Score</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody id="historyTable">
+                <tr>
+                    <td>Technical Interview</td>
+                    <td>28 Dec 2026</td>
+                    <td>90%</td>
+                    <td><span class="completed">Completed</span></td>
+                </tr>
+                <tr>
+                    <td>Aptitude Test</td>
+                    <td>27 Dec 2026</td>
+                    <td>85%</td>
+                    <td><span class="completed">Completed</span></td>
+                </tr>
+                <tr>
+                    <td>Communication Test</td>
+                    <td>26 Dec 2026</td>
+                    <td>78%</td>
+                    <td><span class="completed">Completed</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <footer>© 2026 InterviewAI | AI Powered Interview Preparation</footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
